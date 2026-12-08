@@ -1,6 +1,6 @@
-# UnitScout
+# BidSense
 
-UnitScout is our ARIN 121 final project. It helps storage auction bidders review listing details and photos, identify visible items, and decide what to verify before bidding.
+BidSense is our ARIN 121 final project. It helps storage auction bidders review listing details and photos, identify visible items, and decide what to verify before bidding.
 
 ## Prompt Development
 
@@ -16,4 +16,5 @@ UnitScout is our ARIN 121 final project. It helps storage auction bidders review
 [UnitScout-Build](https://github.com/liamwbeck0/UnitScout-Build) contains the final application source code and local setup instructions.
 
 Website
-https://unitscout-570445924473.us-east1.run.app
+https://bidsense.ai.studio
+
