@@ -10,3 +10,7 @@ UnitScout is our ARIN 121 final project. It helps storage auction bidders review
 - [Cycle 3](system-prompt-cycle-3.md) added rules for matching items across photos to avoid double-counting.
 - [Cycle 4](system-prompt-cycle-4.md) added a **Before Pricing** check for each item to show what a bidder would need to verify before estimating resale value.
 - The [Build prompt](build-prompt.md) contains the instructions we used to create the Bid13 listing importer in Google AI Studio.
+
+## Application Code
+
+[UnitScout-Build](https://github.com/liamwbeck0/UnitScout-Build) contains the final application source code and local setup instructions.
